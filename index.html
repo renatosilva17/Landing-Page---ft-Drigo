@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dragon Hot: sistema de gestão interna para hot dogueiras. Fila da chapa, estoque e caixa em um só lugar.">
+  <title>Dragon Hot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <!-- MENU LATERAL -->
+  <nav id="menu" onclick="this.classList.remove('aberto')">
+    <a href="#vantagens">Vantagens</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#sobre">Sobre Nós</a>
+  </nav>
+
+
+  <!-- TOPO: clicar no dragão abre/fecha o menu -->
+  <header>
+    <button id="botao-menu" type="button" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('aberto')">
+      <img id="logo" src="./imagens dragao/Dragão menor.avif" alt="">
+    </button>
+    <b>Dragon Hot</b>
+  </header>
+
+
+  <main onclick="document.getElementById('menu').classList.remove('aberto')">
+
+
+    <!-- INÍCIO -->
+    <section class="inicio">
+      <div class="texto">
+        <span class="tag">Gestão interna para hot dogueiras</span>
+        <h1>O sistema que coloca sua hot dogueria no <span class="amarelo">Lucro Máximo</span></h1>
+        <p>Domine a fila da chapa, blinde seu estoque por gramas e feche o caixa em segundos, sem depender da internet externa.</p>
+      </div>
+      <img class="dragao-grande" src="./imagens dragao/Dragão Animado.gif" alt="">
+    </section>
+
+
+    <!-- 3 BOXES DE DESTAQUE -->
+    <div class="faixa">
+      <div class="card"><b>⚡ 3x</b><span>mais agilidade</span></div>
+      <div class="card"><b>🛡 100%</b><span>estoque blindado</span></div>
+      <div class="card"><b>⏱ 24/7</b><span>sempre disponível</span></div>
+    </div>
+
+
+    <!-- VANTAGENS -->
+    <section id="vantagens">
+      <span class="tag">Mais controle, menos correria</span>
+      <h2>Vantagens Dragon Hot</h2>
+      <p>Uma gestão mais simples para você focar no que importa: preparar bons lanches e atender bem.</p>
+      <div class="grade quatro">
+        <div class="card"><small>Produção</small><h3>Fila da Chapa organizada</h3><p>Visualize os pedidos em andamento e acompanhe cada etapa da produção.</p></div>
+        <div class="card"><small>Financeiro</small><h3>Caixa sempre sob controle</h3><p>Consulte entradas, saídas e resultados em um só lugar.</p></div>
+        <div class="card"><small>Estoque</small><h3>Ingredientes monitorados</h3><p>Identifique o que precisa de reposição antes que falte.</p></div>
+        <div class="card"><small>Praticidade</small><h3>Informações em uma tela</h3><p>Pedidos, caixa e estoque juntos, sem ficar trocando de página.</p></div>
+      </div>
+    </section>
+
+
+    <!-- AVALIAÇÕES -->
+    <section id="avaliacoes">
+      <span class="tag">Quem usa, recomenda</span>
+      <h2>O que dizem sobre nós</h2>
+      <p>Uma boa ferramenta precisa fazer diferença na rotina.</p>
+      <div class="card"><span class="nota">4,9 ★★★★★</span> Experiências que fazem a diferença</div>
+      <div class="grade">
+        <div class="card"><span class="amarelo">★★★★★</span><p>"A organização dos pedidos deixa a rotina muito mais clara."</p><b>Renato</b></div>
+        <div class="card"><span class="amarelo">★★★★★</span><p>"Ter as informações do caixa e do estoque reunidas ajuda bastante."</p><b>Gabi</b></div>
+      </div>
+    </section>
+
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre">
+      <span class="tag">Nossa essência</span>
+      <h2>Por trás da chama, existe uma ideia</h2>
+      <p>A Dragon Hot nasceu para tornar a gestão de hot dogueiras mais simples, organizada e acessível.</p>
+      <div class="card">
+        <h3>Mais que um sistema, um parceiro na operação</h3>
+        <p>Reunimos recursos para ajudar a organizar pedidos, acompanhar o estoque e visualizar o financeiro.</p>
+      </div>
+      <div class="grade quatro">
+        <div class="card"><small>Missão</small><p>Simplificar a gestão de quem faz acontecer.</p></div>
+        <div class="card"><small>Visão</small><p>Ser uma solução presente no crescimento de pequenos negócios.</p></div>
+        <div class="card"><small>Praticidade</small><p>Informações claras e fáceis de acompanhar.</p></div>
+        <div class="card"><small>Organização</small><p>Mais controle para decisões melhores.</p></div>
+      </div>
+
+
+      <!-- ÚLTIMO RECADO -->
+      <div class="card recado">
+        <img src="./imagens dragao/Dragão menor.avif" alt="">
+        <div>
+          <p>Acesse o painel Dragon Hot na rede local da sua loja em <a href="http://sistema.hotdog.local">http://sistema.hotdog.local</a> e assuma o controle da operação.</p>
+          <b>Pronto para profissionalizar sua chapa?</b>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+</html>
